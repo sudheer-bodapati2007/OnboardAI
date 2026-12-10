@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- OnboardAI compact brand mark (favicon / small UI).
+       Swap this single file when the official logo asset is finalised. -->
+  <defs>
+    <linearGradient id="oai-mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.55" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="11" fill="url(#oai-mark)"/>
+  <path fill="#ffffff" d="M24 8.5c1.1 8 5 11.9 13 13-8 1.1-11.9 5-13 13-1.1-8-5-11.9-13-13 8-1.1 11.9-5 13-13Z"/>
+  <path fill="#ffffff" opacity="0.92" d="M35.5 9c.45 3.2 2 4.75 5.2 5.2-3.2.45-4.75 2-5.2 5.2-.45-3.2-2-4.75-5.2-5.2 3.2-.45 4.75-2 5.2-5.2Z"/>
+</svg>

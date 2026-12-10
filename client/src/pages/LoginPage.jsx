@@ -1,8 +1,9 @@
 // src/pages/LoginPage.jsx
 import React, { useEffect, useRef } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
-import { Sparkles, Shield, Users, ClipboardCheck } from 'lucide-react';
+import { Shield, Users, ClipboardCheck } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext.jsx';
+import { BrandLogo } from '../components/BrandLogo.jsx';
 
 const GOOGLE_CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID;
 
@@ -68,9 +69,7 @@ export default function LoginPage() {
       {/* Left panel — branding */}
       <div className="hidden lg:flex w-1/2 flex-col justify-between p-12 bg-gradient-to-br from-indigo-50 via-slate-50 to-indigo-100 dark:from-navy-950 dark:via-midnight-950 dark:to-navy-900 border-r border-slate-200 dark:border-gray-800">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-navy-600 flex items-center justify-center">
-            <Sparkles className="w-6 h-6 text-white" />
-          </div>
+          <BrandLogo className="w-10 h-10" />
           <span className="text-xl font-bold text-slate-900 dark:text-white">OnboardAI</span>
         </div>
 
@@ -106,9 +105,7 @@ export default function LoginPage() {
         <div className="w-full max-w-sm animate-fadeIn">
           {/* Mobile logo */}
           <div className="lg:hidden flex items-center gap-3 mb-8">
-            <div className="w-9 h-9 rounded-xl bg-navy-600 flex items-center justify-center">
-              <Sparkles className="w-5 h-5 text-white" />
-            </div>
+            <BrandLogo className="w-9 h-9" />
             <span className="text-lg font-bold text-slate-900 dark:text-white">OnboardAI</span>
           </div>
 

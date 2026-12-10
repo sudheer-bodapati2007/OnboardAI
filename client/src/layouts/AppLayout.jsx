@@ -8,7 +8,6 @@ import {
   LogOut,
   Menu,
   X,
-  Sparkles,
   CheckSquare,
   FileText,
   Bot,
@@ -20,6 +19,7 @@ import { useAuth } from '../contexts/AuthContext.jsx';
 import { useTheme } from '../contexts/ThemeContext.jsx';
 import { NotificationDrawer } from '../components/NotificationDrawer.jsx';
 import { ThemeToggle } from '../components/ThemeToggle.jsx';
+import { BrandLogo } from '../components/BrandLogo.jsx';
 import { employeesApi } from '../services/api.js';
 
 const HR_NAV = [
@@ -74,9 +74,7 @@ export function AppLayout() {
     <div className="flex flex-col h-full">
       {/* Logo */}
       <div className="flex items-center gap-3 px-4 py-6 border-b border-slate-200 dark:border-gray-700">
-        <div className="w-8 h-8 rounded-lg bg-navy-600 flex items-center justify-center">
-          <Sparkles className="w-5 h-5 text-white" />
-        </div>
+        <BrandLogo className="w-8 h-8" />
         <div>
           <h1 className="text-base font-bold text-gray-900 dark:text-white">OnboardAI</h1>
           <p className="text-xs text-gray-500 dark:text-gray-400">Employee Onboarding</p>
@@ -187,9 +185,7 @@ export function AppLayout() {
 
           {/* Mobile logo */}
           <div className="flex lg:hidden items-center gap-2">
-            <div className="w-6 h-6 rounded-md bg-navy-600 flex items-center justify-center">
-              <Sparkles className="w-4 h-4 text-white" />
-            </div>
+            <BrandLogo className="w-6 h-6" />
             <span className="font-semibold text-gray-900 dark:text-white text-sm">OnboardAI</span>
           </div>
 
